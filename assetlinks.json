@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.vexon.admin",
+        "sha256_cert_fingerprints": ["EA:33:84:AE:F0:04:75:81:4A:6C:28:84:FE:52:83:3C:B1:DE:83:9A:BC:A5:AF:D0:FF:73:11:31:E9:34:A5:8D"]
+      }
+    }]
